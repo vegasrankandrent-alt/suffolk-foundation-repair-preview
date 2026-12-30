@@ -216,3 +216,4 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(38,30,26,.1)
 .review{margin:0}.review blockquote{margin:0 0 .8em}.review figcaption{font-weight:600}.stars{color:var(--accent);font-size:1.2rem;margin:0 0 .4em}
 .form-status{margin:0;padding:8px 10px;border-radius:8px;background:#fff6cc;color:#4d4000;text-align:center;font-size:14px}
 .form-status.show{font-weight:600}
+.form-status:empty{display:none}
